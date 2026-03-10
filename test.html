@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Minimal - Test Deploy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #0a0a0a;
+            color: #fff;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .container {
+            max-width: 600px;
+            padding: 2rem;
+        }
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .card {
+            background: #1a1a1a;
+            padding: 2rem;
+            border-radius: 15px;
+            margin: 2rem 0;
+            border: 1px solid #333;
+        }
+        .status {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            background: #00ff8820;
+            border: 1px solid #00ff88;
+            color: #00ff88;
+            border-radius: 30px;
+            font-size: 0.9rem;
+        }
+        .footer {
+            color: #666;
+            font-size: 0.9rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>DEPLOY TEST</h1>
+        <div class="card">
+            <div class="status">✅ BERHASIL DEPLOY</div>
+            <p style="margin: 1rem 0; color: #aaa;">
+                Website ini berhasil di-deploy ke GitHub Pages<br>
+                via Telegram Bot
+            </p>
+            <p style="color: #4ecdc4; font-size: 1.2rem;">
+                🚀 Deployed at: <span id="time"></span>
+            </p>
+        </div>
+        <div class="footer">
+            Test File untuk Bot Deploy GitHub
+        </div>
+    </div>
+    <script>
+        document.getElementById('time').innerText = new Date().toLocaleString('id-ID');
+    </script>
+</body>
+</html>
